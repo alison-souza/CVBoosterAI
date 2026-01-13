@@ -1,0 +1,20 @@
+{
+  "name": "cvbooster-backend",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "docx": "^8.5.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "html-pdf": "^3.0.1",
+    "mammoth": "^1.11.0",
+    "marked": "^17.0.1",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.104.0",
+    "pdf-parse": "^1.1.4",
+    "pdfkit": "^0.17.2"
+  }
+}
